@@ -1,0 +1,17 @@
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.swp
+*.tmp
+*.bak
+
+# School materials
+*subject*
+*Subject*
+*.pdf
